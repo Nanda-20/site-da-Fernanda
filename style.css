@@ -1,0 +1,45 @@
+body {
+color: rgb(186, 224, 17);
+background-color: black;
+margin: 0px;
+font-size: 25px;
+}
+
+header{
+    color: rgb(39, 114, 5);
+    font-size: 42px;
+    padding: 10px;
+    border-bottom: solid 2px rgb(6, 240, 18); 
+}
+
+.chamada {
+padding-bottom: 80px;
+padding-top: 80px;
+display: flex;
+justify-content: center;
+background: rgb(42, 218, 11);
+}
+
+.chamada-texto{
+    margin-right: 3%;
+}
+
+h1{
+    font-size: 40px;
+    color: darkcyan;
+}
+
+li{
+    padding: 20px;
+    font-size: 25px;
+    display: inline-block;
+    text-decoration: none;
+    border-bottom:  3px;
+    color: blanchedalmond;
+}
+
+h2{
+    font-size: 40px;
+    color: darkcyan;
+
+}
